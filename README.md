@@ -1,8 +1,8 @@
 # Delete Prod, Say Please — Note
 
 [![make.fun bounty](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
-[![make.fun rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
-[![make.fun reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/xieerbtanm-ship-it/delete-prod-say-please-note/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9/leaderboard)
+[![reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/xieerbtanm-ship-it/delete-prod-say-please-note/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 
 Entry for the make.fun bounty
 [u-neon-autonomous-delete-prod-say-please-af4c2ea9](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9),
